@@ -14,4 +14,11 @@ public class Main {
         System.out.println("Proyecto para practica Github");
         saludarAlberto();
     } 
-}
+    
+        public class AntonioTejera {
+        public static void saludarAntonio(){
+        System.out.println("Hola soy Antonio Tejera");}
+
+}  
+
+
