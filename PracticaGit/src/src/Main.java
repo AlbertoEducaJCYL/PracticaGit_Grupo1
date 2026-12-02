@@ -9,12 +9,12 @@ public class Main {
         Lenin l = new Lenin("Lenin","test",22);
         System.out.println(l.toString());
         /**
-         * Comment by Lenin
+         * Comment by Lenin y Anton
          * */
         System.out.println("Proyecto para practica Github");
         saludarAlberto();
     } 
-    
+
         public class AntonioTejera {
         public static void saludarAntonio(){
         System.out.println("Hola soy Antonio Tejera");}
